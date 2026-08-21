@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+ollama
+mysql-connector-python
+rich
+odfpy
+openpyxl
+ddgs
+beautifulsoup4
